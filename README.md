@@ -6,6 +6,9 @@ in DSCI 522 (Data Science Workflows).
 The instructions are on the DSCI 522 course website.
 
 ### Dependencies
+[Github Pages](demarillacizere.github.io/DSCI_522_individual_assignment_quarto_r/)
+
+### Dependencies
 
 - [Docker](https://www.docker.com/)
 
