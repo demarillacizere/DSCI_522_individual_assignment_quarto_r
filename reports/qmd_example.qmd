@@ -42,7 +42,7 @@ Suppose we were interested in looking in more closely at the province with the h
 #| label: tbl-horse-sd
 #| tbl-cap: Standard deviation of historical (1906-1972) horse populations for each Canadian province.
 
-horses_sd_table <- read_csv("../results/horses_sd.csv")
+horses_sd_table <- read_csv("../results/horses_sd.csv", show_col_types = FALSE)
 largest_sd <- horses_sd_table$Province[1]
 knitr::kable(horses_sd_table)
 ```
